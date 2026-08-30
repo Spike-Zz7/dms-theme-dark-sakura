@@ -1,0 +1,41 @@
+// User-managed Dark Sakura overrides; safe from DMS regeneration.
+layout {
+    background-color "#120d14"
+
+    focus-ring {
+        active-gradient from="#ff8fa3" to="#d8a4ca" angle=135
+        inactive-color "#2a1e2b"
+        urgent-color "#ff5470"
+    }
+
+    border {
+        active-gradient from="#ff8fa3" to="#caa6df" angle=135
+        inactive-color "#2a1e2b"
+        urgent-color "#ff5470"
+    }
+
+    shadow {
+        on
+        softness 28
+        spread 4
+        offset x=0 y=4
+        color "#0b060d90"
+    }
+
+    tab-indicator {
+        active-gradient from="#ff8fa3" to="#d8a4ca" angle=90
+        inactive-color "#2a1e2b"
+        urgent-color "#ff5470"
+    }
+
+    insert-hint {
+        color "#ff8fa350"
+    }
+}
+
+recent-windows {
+    highlight {
+        active-color "#5e1d36"
+        urgent-color "#ff5470"
+    }
+}
